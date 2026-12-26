@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Potholder Hand</title>
+  <link rel="stylesheet" href="project.css">
+  <style>
+    .project-page-wrapper {
+      margin: 0 auto;
+    }
+    .project-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+    }
+    .potholder-photo {
+      display: block;
+      width: 100%;
+      border-radius: 6px;
+    }
+    .project-sidebar p {
+      margin: 0 0 16px;
+    }
+    .project-sidebar dt {
+      font-weight: 600;
+    }
+    .project-sidebar dd {
+      margin: 2px 0 0;
+    }
+    body.projects-page .project-images-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .project-images-grid figure {
+      margin: 0;
+    }
+    .project-images-grid img {
+      width: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .project-images-grid img.expanded {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.92);
+      border-radius: 0;
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .project-layout,
+      body.projects-page .project-images-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="projects-page">
+
+  <nav>
+    <a href="index.html#projects">← Back to projects</a>
+  </nav>
+
+  <div class="project-page-wrapper">
+    <header class="project-header">
+      <h1>Potholder Hand</h1>
+      <div class="project-meta">
+        Part of the MyHand project, Columbia ROAM Lab <br>
+        Role: Undergraduate Student Researcher <br>
+        January 2026 – Present
+      </div>
+    </header>
+
+    <section class="project-layout">
+      <img class="potholder-photo" src="Images/potholder_device.jpg" alt="The Potholder Hand prototype with its motor, strings and finger bar">
+
+      <div class="project-sidebar">
+        <h3>Project Overview</h3>
+        <p>MyHand is a larger project at Columbia's ROAM Lab: a wearable robotic device that helps stroke survivors open their hand. An armband senses the user's muscle signals, and a motor pulls on strings to straighten the fingers. One challenge is that the finger pieces can twist or slide out of place during use.</p>
+        <p>My work is on Potholder Hand, a subproject of MyHand that tries to solve the twisting. It connects all four fingers to one rigid bar, and each fingertip sits in a cap that slides along its own slot as the hand opens and closes.</p>
+        <p>The first prototype fit my hand but not everyone's, so I came up with a way to measure each person's finger path and size the slots to match. When the caps kept coming loose, I redesigned them to screw on securely. Next, we plan to test new bar materials to reduce friction and get feedback from stroke patients.</p>
+        <dl>
+          <dt>Skills Developed</dt>
+          <dd>SolidWorks, 3D Printing, Resin Printing, Arduino IDE</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="project-h4">Images</div>
+      <div class="project-subdescription">(Click on image to expand)</div>
+      <div class="project-images-grid">
+        <figure>
+          <img src="Images/potholder_action.jpg" alt="Arnia wearing the Potholder Hand" onclick="this.classList.toggle('expanded')">
+          <figcaption>Testing the Potholder Hand on my own hand.</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/potholder_measuring.png" alt="Three steps for measuring a finger path" onclick="this.classList.toggle('expanded')">
+          <figcaption>My process for fitting the slots to each person.</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/potholder_bar.png" alt="CAD of the finger bar" onclick="this.classList.toggle('expanded')">
+          <figcaption>CAD of the finger bar, with one slot for each finger.</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/potholder_cap.jpg" alt="A finger cap with its screw and bearing" onclick="this.classList.toggle('expanded')">
+          <figcaption>A finger cap with my screw-on design.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
