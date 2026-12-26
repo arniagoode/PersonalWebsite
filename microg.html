@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HALOS: Lunar Light Stand</title>
+  <link rel="stylesheet" href="project.css">
+  <style>
+    .project-page-wrapper {
+      margin: 0 auto;
+    }
+    .project-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+    }
+    .halos-photos {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-width: 0;
+    }
+    .halos-photos img {
+      display: block;
+      min-width: 0;
+      height: auto;
+      border-radius: 6px;
+    }
+    .halos-photos .folded {
+      flex: 505;
+    }
+    .halos-photos .extended {
+      flex: 272;
+    }
+    .project-sidebar p {
+      margin: 0 0 16px;
+    }
+    .project-sidebar dt {
+      font-weight: 600;
+    }
+    .project-sidebar dd {
+      margin: 2px 0 0;
+    }
+    .project-images-grid {
+      display: grid;
+    }
+    .project-images-grid figure {
+      margin: 0;
+    }
+    .project-images-grid img {
+      width: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .project-images-grid img.expanded {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.92);
+      border-radius: 0;
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .project-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body class="projects-page">
+
+  <nav>
+    <a href="index.html#projects">← Back to projects</a>
+  </nav>
+
+  <div class="project-page-wrapper">
+    <header class="project-header">
+      <h1>HALOS: Lunar Light Stand</h1>
+      <div class="project-meta">
+        Co-Lead, Columbia Space Initiative Micro-g NExT Team <br>
+        September 2026 – Present
+      </div>
+    </header>
+
+    <section class="project-layout">
+      <div class="halos-photos">
+        <img class="folded" src="Images/halos_folded.png" alt="CAD model of HALOS folded up">
+        <img class="extended" src="Images/halos_extended.png" alt="CAD model of HALOS fully extended">
+      </div>
+
+      <div class="project-sidebar">
+        <h3>Project Overview</h3>
+        <p>HALOS (Highly Adjustable Lunar Observatory Stand) is a portable stand that holds lights, cameras and other tools for astronauts at the Moon's South Pole, where harsh light and long shadows make it hard to see. NASA accepted our proposal for its Micro-g NExT challenge, and we will present our final prototype in Houston in June 2027.</p>
+        <p>I co-lead the team of 15. I led the CAD and co-led writing the proposal, and I now lead manufacturing, including 3D printing, resin printing and CNC milling.</p>
+        <p>Most of the stand's height comes from its neck, which is made of ten tubes that nest inside each other like a telescope. Each tube slides up and locks with a small twist, so the stand can go from about 2 feet tall to 20 feet without any power. The three legs adjust separately, so it can stand upright on slopes of up to 25 degrees.</p>
+        <dl>
+          <dt>Skills Developed</dt>
+          <dd>SolidWorks, 3D Printing, Resin Printing, CNC Milling, Technical Writing, Team Leadership</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="project-h4">Images</div>
+      <div class="project-subdescription">(Click on image to expand)</div>
+      <div class="project-images-grid">
+        <figure>
+          <img src="Images/halos_neck.png" alt="CAD of the nested neck tubes" onclick="this.classList.toggle('expanded')">
+          <figcaption>The ten neck tubes nested inside each other.</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/halos_foot.png" alt="CAD of the swivel foot" onclick="this.classList.toggle('expanded')">
+          <figcaption>The swivel foot, which tilts to sit flat on rough ground.</figcaption>
+        </figure>
+        <figure>
+          <img src="Images/halos_tool.png" alt="CAD of the rotating tool interface" onclick="this.classList.toggle('expanded')">
+          <figcaption>The rotating top, where lights and cameras attach.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
